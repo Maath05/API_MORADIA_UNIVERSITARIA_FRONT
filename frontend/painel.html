@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Anúncios — Residência Fundão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Residência Fundão</a>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container">
+        <div id="mensagem-painel" class="alerta"></div>
+
+        <section class="box">
+            <h2 id="titulo-form-anuncio">Publicar Novo Alojamento</h2>
+            <form id="form-anuncio" class="form-stack">
+                <input type="hidden" id="anuncio-id">
+
+                <div class="form-row">
+                    <div class="campo">
+                        <label for="anuncio-nome">Título / Nome do Alojamento *</label>
+                        <input type="text" id="anuncio-nome" placeholder="Ex: Quarto individual próximo ao ponto final" required>
+                    </div>
+                    <div class="campo">
+                        <label for="anuncio-valor">Valor Mensal (R$) *</label>
+                        <input type="number" id="anuncio-valor" step="0.01" min="0" placeholder="750.00" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="campo">
+                        <label for="anuncio-quartos">Nº de Quartos</label>
+                        <input type="number" id="anuncio-quartos" value="1" min="1" required>
+                    </div>
+                    <div class="campo">
+                        <label for="anuncio-cozinhas">Nº de Cozinhas</label>
+                        <input type="number" id="anuncio-cozinhas" value="1" min="0" required>
+                    </div>
+                    <div class="campo">
+                        <label for="anuncio-banheiros">Nº de Banheiros</label>
+                        <input type="number" id="anuncio-banheiros" value="1" min="1" required>
+                    </div>
+                </div>
+
+                <div class="campo" id="grupo-fotos">
+                    <label for="anuncio-fotos">Fotos do Alojamento (até 5 imagens JPG/PNG/WEBP)</label>
+                    <input type="file" id="anuncio-fotos" accept="image/jpeg,image/png,image/webp" multiple>
+                </div>
+
+                <div style="display: flex; gap: 0.75rem;">
+                    <button type="submit" class="btn btn-primary" id="btn-salvar-anuncio">Publicar Anúncio</button>
+                    <button type="button" class="btn btn-secondary" id="btn-cancelar-edicao" style="display: none;">Cancelar Edição</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2 style="margin-bottom: 1rem;">Meus Alojamentos Publicados</h2>
+            <div id="meus-imoveis" class="grid-imoveis"></div>
+        </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/painel.js"></script>
+</body>
+</html>

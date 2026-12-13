@@ -12,7 +12,7 @@ app.use(express.json());
 
 // Libera as fotos enviadas e as telas do front-end
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
-app.use(express.static(path.join(__dirname, '..', 'frontend')));
+app.use(express.static(path.join(__dirname, 'frontend')));
 
 // Rotas da API
 app.use('/api', routes);

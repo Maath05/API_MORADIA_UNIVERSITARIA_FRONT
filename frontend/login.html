@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="container">Entrar ou Cadastrar — Residência Fundão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Residência Fundão</a>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container">
+        <div id="mensagem-auth" class="alerta"></div>
+
+        <div class="auth-grid">
+            <section class="box">
+                <h2>Já tenho conta</h2>
+                <form id="form-login" class="form-stack">
+                    <div class="campo">
+                        <label for="login-email">E-mail</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="login-senha">Senha</label>
+                        <input type="password" id="login-senha" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+            </section>
+
+            <section class="box">
+                <h2>Cadastrar como Anunciante</h2>
+                <form id="form-cadastro" class="form-stack">
+                    <div class="campo">
+                        <label for="cad-nome">Nome completo *</label>
+                        <input type="text" id="cad-nome" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="campo">
+                            <label for="cad-cpf">CPF (11 números) *</label>
+                            <input type="text" id="cad-cpf" maxlength="14" placeholder="00000000000" required>
+                        </div>
+                        <div class="campo">
+                            <label for="cad-telefone">WhatsApp / Telefone *</label>
+                            <input type="text" id="cad-telefone" placeholder="21999998888" required>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="cad-email">E-mail *</label>
+                        <input type="email" id="cad-email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="cad-senha">Senha *</label>
+                        <input type="password" id="cad-senha" minlength="6" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Criar Conta</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

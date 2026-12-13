@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residência Fundão — Catálogo de Alojamentos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Residência Fundão</a>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Alojamentos na Vila Universitária do Fundão</h1>
+            <p>Encontre quartos, kitnets e repúblicas próximos à UFRJ direto com os moradores.</p>
+        </section>
+
+        <form id="form-filtros" class="filtros">
+            <div class="campo">
+                <label for="filtro-valor">Valor máximo (R$)</label>
+                <input type="number" id="filtro-valor" placeholder="Ex: 900" min="0">
+            </div>
+            <div class="campo">
+                <label for="filtro-quartos">Mínimo de quartos</label>
+                <select id="filtro-quartos">
+                    <option value="">Qualquer quantidade</option>
+                    <option value="1">1+ quarto</option>
+                    <option value="2">2+ quartos</option>
+                    <option value="3">3+ quartos</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Filtrar</button>
+            <button type="button" id="btn-limpar" class="btn btn-secondary">Limpar</button>
+        </form>
+
+        <div id="mensagem-catalogo" class="alerta"></div>
+        <section id="lista-imoveis" class="grid-imoveis"></section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/catalogo.js"></script>
+</body>
+</html>

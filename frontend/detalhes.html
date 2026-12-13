@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Alojamento — Residência Fundão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Residência Fundão</a>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container">
+        <div id="mensagem-detalhes" class="alerta"></div>
+
+        <section id="conteudo-imovel" class="box"></section>
+
+        <section class="box">
+            <h2>Avaliações de Visitantes e Moradores</h2>
+            <div id="lista-avaliacoes" style="margin: 1rem 0;"></div>
+
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 1.5rem 0;">
+
+            <h3>Deixe sua avaliação</h3>
+            <form id="form-avaliacao" class="form-stack">
+                <div class="form-row">
+                    <div class="campo">
+                        <label for="aval-nome">Seu nome</label>
+                        <input type="text" id="aval-nome" placeholder="Visitante">
+                    </div>
+                    <div class="campo">
+                        <label for="aval-nota">Nota (1 a 5) *</label>
+                        <select id="aval-nota" required>
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muito bom</option>
+                            <option value="3">3 - Regular</option>
+                            <option value="2">2 - Ruim</option>
+                            <option value="1">1 - Péssimo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="campo">
+                    <label for="aval-comentario">Comentário</label>
+                    <textarea id="aval-comentario" rows="3" placeholder="Conte como foi sua visita ou experiência..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar Avaliação</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/detalhes.js"></script>
+</body>
+</html>
